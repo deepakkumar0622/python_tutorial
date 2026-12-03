@@ -1,0 +1,91 @@
+DataTypes functions :
+    1 - type() - Is a function which helps to find the data type of the declared variable.
+    2 - isinstance() - Is a function also allows you to check for multiple types at once.
+
+String:
+    A string is a sequence of characters surrounded by either single or double quotation marks.
+
+    - Escape characters:
+        \n : A new line
+        \t : A tab space
+        \\ : A single backslash
+
+    - in Operator:
+        Python provides the `in` operator to check whether a character or a sequence of characters exists in a string. It returns True or False.
+
+    - len() Function:
+        Used to find the total number of characters in a string, including spaces.
+
+    - Indexing:
+        Used to access individual characters in a string using their position.
+        Python uses zero-based indexing, meaning the first character starts at index 0.
+
+    - Negative Indexing:
+        Used to access characters from the end of a string.
+        -1 represents the last character, -2 represents the second-last character.
+
+    - String Immutability:
+        Strings are immutable in Python, meaning we cannot directly modify their characters after creation.
+        However, we can reassign a variable with a new string value.
+
+    String Concatenation and Interpolation:
+
+    - String Concatenation:
+        Used to combine two or more strings using the `+` operator.
+
+    - String Repetition:
+        Used to repeat a string multiple times using the `*` operator.
+
+    - str() Function:
+        Used to convert other data types into strings.
+
+    - += Operator:
+        Used to concatenate a string and assign the result back to the same variable.
+
+    - *= Operator:
+        Used to repeat a string and assign the result back to the same variable.
+
+    - String Interpolation:
+        Used to insert variables and expressions inside a string.
+
+    - f-Strings:
+        Used to perform string interpolation by placing variables or expressions inside curly braces `{}`.
+
+    String Slicing:
+
+    - String Slicing:
+        Used to extract a specific portion of a string using start and stop indexes.
+
+    - Stop Index:
+        The stop index is non-inclusive, meaning the character at that index is not included.
+
+    - Omitting Indexes:
+        We can omit the start or stop index. Python automatically uses the beginning or end of the string.
+
+    - Step Parameter:
+        Used to specify how many characters to skip while slicing a string.
+
+    - Reverse String:
+        We can reverse a string using a step value of `-1`.
+
+    - String Immutability:
+        Slicing does not modify the original string. It returns a new string.
+
+    String Methods:
+
+        A method is a function that is called on a value using a dot (`.`).
+
+        - upper(): Converts all characters into uppercase.
+        - lower(): Converts all characters into lowercase.
+        - strip(): Removes leading and trailing whitespace or specified characters.
+        - replace(old, new): Replaces all occurrences of old text with new text.
+        - split(): Splits a string into a list of strings.
+        - join(): Combines strings from a collection using a separator.
+        - startswith(): Checks whether a string starts with a specified value.
+        - endswith(): Checks whether a string ends with a specified value.
+        - find(): Returns the index of the first occurrence of a substring, or -1 if not found.
+        - count(): Counts the occurrences of a substring.
+        - capitalize(): Capitalizes the first character and converts the remaining characters to lowercase.
+        - isupper(): Checks whether all cased characters are uppercase.
+        - islower(): Checks whether all cased characters are lowercase.
+        - title(): Capitalizes the first letter of each word.
